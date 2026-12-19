@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "TTV8.aternos.me:54785",
+    "ip": "TTV8.aternos.me",
     "port": 54785,
     "version": "",
     "try-creative": false
